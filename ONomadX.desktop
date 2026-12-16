@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ONomadX
+GenericName=HashiCorp Nomad Security Auditor
+Comment=HashiCorp Nomad config auditor — agent HCL/JSON, job specs, ACL policies, TLS, gossip, drivers, volumes, Vault, perms; CWE/ATT&CK, A–F grade & SARIF
+Exec=x-terminal-emulator -e bash -c "ONomadX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=ONomadX;owlsec;nomad;hashicorp;hcl;acl;tls;vault;audit;
+StartupNotify=true
