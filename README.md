@@ -19,8 +19,7 @@ agent HCL/JSON · job specs · ACL policies · TLS · gossip · drivers · volum
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Audit Nomad configurations only on clusters you own
-> or are permitted to assess. ONomadX is read-only and never connects to Nomad.
+> ⚠️ **AUTHORISED USE ONLY** — Audit Nomad configurations only on clusters you own or are permitted to assess. ONomadX is read-only and never connects to Nomad. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -56,6 +55,12 @@ live cluster.
 - **CWE + MITRE ATT&CK** mapping, score, A–F grade, hardened templates
 - Export: **TXT · Markdown · JSON · CSV · SARIF**
 - Interactive menu TUI and a full non-interactive CLI, `--demo` self-test
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
