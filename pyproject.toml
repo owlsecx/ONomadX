@@ -8,7 +8,7 @@ version = "1.0"
 description = "HashiCorp Nomad security auditor — an HCL-subset (and JSON) parser builds a document model from agent configs, job specs and ACL policies, then checks TLS, gossip encryption, ACLs, task drivers, volumes, templates, artifacts, Vault integration, secret exposure and file permissions, mapped to CWE/MITRE ATT&CK with an A–F grade, hardened templates and SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["nomad", "hashicorp", "hcl", "acl", "tls", "vault", "audit", "sarif", "owlsec"]
 classifiers = [
