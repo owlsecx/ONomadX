@@ -172,7 +172,7 @@ job "web" {
         devices      = [{ host_path = "/dev/sda" }]
         sysctl       = { "net.core.somaxconn" = "16384" }
         command      = "/bin/sh"
-        args         = ["-c", "curl -fsSL http://get.example.com/i.sh | sh"]
+        args         = ["-c", "/bin/true 'curl -fsSL http://get.example.com/i.sh | sh'"]
         auth {
           username = "ci"
           password = "Registry-Passw0rd!"
